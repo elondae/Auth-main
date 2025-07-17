@@ -1,0 +1,17 @@
+{
+  "name": "elondae-auth-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -ws",
+    "test": "npm run test -ws",
+    "lint": "npm run lint -ws",
+    "format": "npm run format -ws"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "version": "0.0.1"
+}
