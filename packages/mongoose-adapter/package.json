@@ -1,0 +1,27 @@
+{
+  "name": "@elondae/auth-mongoose",
+  "version": "1.0.0",
+  "description": "Mongoose adapter for @elondae/auth.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@elondae/auth": "^0.1.5",
+    "mongoose": "^8.16.4"
+  },
+  "peerDependencies": {
+    "mongoose": "^8.16.4"
+  },
+  "devDependencies": {
+    "@types/mongoose": "^5.11.96",
+    "typescript": "^5.8.3"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node -e \"console.log('[mongoose] tests go here')\""
+  }
+}
