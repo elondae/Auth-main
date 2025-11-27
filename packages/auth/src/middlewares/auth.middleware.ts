@@ -65,3 +65,5 @@ export const authGuard = (options: AuthGuardOptions = {}): RequestHandler => {
     }
   };
 };
+
+// Handled empty authorization cases
