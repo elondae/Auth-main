@@ -172,3 +172,5 @@ export const resetPassword = async (req: Request, res: Response) => {
     return res.status(400).json({ success: false, message: err.message });
   }
 };
+
+// Log verification attempts
