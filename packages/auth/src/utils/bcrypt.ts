@@ -7,3 +7,5 @@ export const hashpassword = async (password: string) => {
 export const comparePassword = async (plain: string, hashed: string) => {
   return await bcrypt.compare(plain, hashed);
 };
+
+// Salt rounds 12 constant
