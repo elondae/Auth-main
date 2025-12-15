@@ -50,3 +50,5 @@ export function getUserModel(mongooseInstance: typeof mongoose) {
     mongooseInstance.models.User || mongooseInstance.model("User", userSchema)
   );
 }
+
+// Mongoose email indexes
