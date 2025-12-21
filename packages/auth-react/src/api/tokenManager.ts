@@ -13,3 +13,5 @@ export const tokenManager = {
     localStorage.removeItem(ACCESS_KEY);
   },
 };
+
+// Handle private mode exceptions
