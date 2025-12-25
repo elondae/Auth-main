@@ -34,3 +34,5 @@ app.use(
 connectDb(() => {
   app.listen(8000, () => console.log("running on port 8000"));
 });
+
+// Mount api prefix
