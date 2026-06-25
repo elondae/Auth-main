@@ -10,7 +10,7 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "@elondae/auth": "^0.1.5",
+    "@elondae/auth": "^1.0.0",
     "mongoose": "^8.16.4"
   },
   "peerDependencies": {
